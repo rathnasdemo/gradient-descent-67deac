@@ -13,6 +13,13 @@
     "terms": { "title": "Terms", "body": "gala/theme-pages/terms.md" },
     "privacy": { "title": "Privacy", "body": "gala/theme-pages/privacy.md" }
   },
+  "newsletter": {
+    "mode": "galascribe",
+    "title": "Get new posts by email",
+    "text": "Join the newsletter and every new post lands in your inbox.",
+    "emailContent": "card",
+    "replyToOwner": false
+  },
   "postAction": {
     "kind": "link",
     "heading": "Start your own site today",
