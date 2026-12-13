@@ -19,6 +19,30 @@
       "label": "About",
       "route": "/about",
       "children": []
+    },
+    {
+      "type": "external",
+      "label": "Plans and pricing",
+      "url": "https://app.galascribe.com/pricing",
+      "children": []
+    },
+    {
+      "type": "external",
+      "label": "Galascribe and WordPress",
+      "url": "https://app.galascribe.com/compare/wordpress",
+      "children": []
+    },
+    {
+      "type": "external",
+      "label": "Galascribe and Ghost",
+      "url": "https://app.galascribe.com/compare/ghost",
+      "children": []
+    },
+    {
+      "type": "external",
+      "label": "Galascribe and Substack",
+      "url": "https://app.galascribe.com/compare/substack",
+      "children": []
     }
   ],
   "footerItems": [],
