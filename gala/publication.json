@@ -31,5 +31,10 @@
     "label": "Try Galascribe",
     "url": "https://app.galascribe.com/"
   },
+  "embeds": {
+    "allowedOrigins": [
+      "https://jo4.io"
+    ]
+  },
   "extensions": {}
 }
