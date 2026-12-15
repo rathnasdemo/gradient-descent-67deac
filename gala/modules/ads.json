@@ -1,6 +1,0 @@
-{
-  "schemaId": "urn:gala:schema:ads-config:2.0.0",
-  "schemaVersion": "2.0.0",
-  "provider": "google-adsense",
-  "publisherId": "ca-pub-0000000000000001"
-}
