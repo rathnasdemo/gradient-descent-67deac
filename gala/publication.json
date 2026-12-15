@@ -7,7 +7,11 @@
   "description": "Preview built by Galascribe from The Gradient Descent's YouTube videos. Not yet claimed by The, and hidden from search engines until then.",
   "canonicalBase": "https://demo.galascribe.com/gradient-descent-67deac/",
   "defaultLanguage": "en-US",
-  "authors": ["gala/authors/placeholder-author.json"],
+  "authors": [
+    "gala/authors/placeholder-author.json",
+    "gala/authors/jo-fourcheck.json",
+    "gala/authors/mira-readback.json"
+  ],
   "socialLinks": [],
   "policies": {
     "terms": { "title": "Terms", "body": "gala/theme-pages/terms.md" },
