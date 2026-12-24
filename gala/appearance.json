@@ -8,5 +8,6 @@
   "typeScale": "standard",
   "fontAssetRefs": [],
   "tokens": {},
-  "extensions": {}
+  "extensions": {},
+  "mediaColor": "original"
 }
