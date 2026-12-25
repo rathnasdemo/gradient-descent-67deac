@@ -7,11 +7,13 @@ title: Picture check test, 25 December
 language: en-US
 authors:
 - 01a18d9d-79e5-7c39-be94-b1e4e492d24b
-tags: &id001 []
+tags:
+- test
 status: draft
 createdAt: '2026-12-25T16:28:49.439Z'
+updatedAt: '2026-12-25T16:32:12.419Z'
 slug: picture-check-test-1225
-redirects: *id001
+redirects: []
 extensions: {}
 ---
 A short test post. It exists to start one publish of this test site so that the pictures in the site's repository are checked.
