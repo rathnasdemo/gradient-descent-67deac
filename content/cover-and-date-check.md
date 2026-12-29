@@ -12,7 +12,7 @@ tags:
   - check
 status: published
 createdAt: '2026-12-28T07:00:00.000Z'
-publishedAt: '2026-12-28T07:00:00.000Z'
+publishedAt: '2026-12-20T17:30:00.000Z'
 slug: cover-and-date-check
 hero:
   path: assets/content-cover-and-date-check-cover-check.png
