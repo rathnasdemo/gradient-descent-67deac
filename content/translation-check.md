@@ -3,7 +3,7 @@ schemaId: urn:gala:schema:content-frontmatter:2.0.0
 schemaVersion: '2.0.0'
 id: 01a2c475-9f68-7a3b-ad4e-c036b3b99ef3
 kind: article
-title: Translation check
+title: Translation check a58987
 description: A check of translations.
 language: en-US
 authors:
@@ -13,6 +13,7 @@ tags:
 status: published
 createdAt: '2026-12-28T07:00:00.000Z'
 publishedAt: '2026-12-28T07:00:00.000Z'
+updatedAt: '2026-12-30T02:12:39.033Z'
 slug: translation-check
 redirects: []
 newsletter: ineligible
