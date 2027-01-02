@@ -27,9 +27,9 @@
     "templateModules": []
   },
   "theme": {
-    "package": "@rathnasgala2/theme-default",
+    "package": "@rathnasgala2/theme-minimal",
     "version": "4.2.1",
-    "integrity": "sha256:ea1f69574ca58ab201ccb2498536ebdaa7f09b5e98e6d8c064a0326e3ec71a22",
+    "integrity": "sha256:b90a0ea85e5a5bd8c456dab9cfb96af834fda3f4e3d1552de9435c6a907ca2a3",
     "registry": "https://registry.npmjs.org/",
     "contractVersion": "4.1.0",
     "compatibleWith": "^4.0.0"
@@ -70,5 +70,5 @@
   ],
   "dependencies": [],
   "dependencyDag": [],
-  "lockDigest": "sha256:3aa465f9ca27cb36dc24c792b3dceb079bdc86da40d26d9141401afa6ae324a7"
+  "lockDigest": "sha256:42417ca73216391bc7d6588b4da6c22f25fb3156340f6ce2fcc9d348c0c1855d"
 }
